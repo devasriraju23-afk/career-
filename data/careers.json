@@ -1,0 +1,230 @@
+[
+  {
+    "role": "Full Stack Developer",
+    "category": "Software Engineering",
+    "description": "Build end-to-end web applications, working on both client-side and server-side code. Design and implement scalable systems.",
+    "required_skills": ["JavaScript", "React", "Node.js", "SQL", "Git", "REST APIs", "HTML", "CSS"],
+    "nice_to_have": ["TypeScript", "Docker", "AWS", "GraphQL", "Redis"],
+    "avg_salary": "$95,000 - $140,000",
+    "growth_rate": "25%",
+    "roadmap": [
+      "Master HTML, CSS, JavaScript fundamentals",
+      "Learn a frontend framework (React/Vue/Angular)",
+      "Learn backend (Node.js/Python/Java)",
+      "Understand databases (SQL + NoSQL)",
+      "Learn version control (Git)",
+      "Build 3-5 full-stack projects",
+      "Learn cloud basics (AWS/GCP/Azure)",
+      "Contribute to open source"
+    ]
+  },
+  {
+    "role": "Data Scientist",
+    "category": "Data & AI",
+    "description": "Extract insights from large datasets using statistical analysis, machine learning, and data visualization to drive business decisions.",
+    "required_skills": ["Python", "Machine Learning", "Statistics", "SQL", "Data Visualization", "Pandas", "NumPy"],
+    "nice_to_have": ["TensorFlow", "PyTorch", "Spark", "Tableau", "R", "Deep Learning"],
+    "avg_salary": "$100,000 - $150,000",
+    "growth_rate": "35%",
+    "roadmap": [
+      "Learn Python programming",
+      "Master statistics and probability",
+      "Learn data manipulation (Pandas, NumPy)",
+      "Study machine learning algorithms",
+      "Practice with Kaggle competitions",
+      "Learn data visualization (Matplotlib, Seaborn)",
+      "Study deep learning fundamentals",
+      "Work on real-world datasets"
+    ]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "description": "Design, build, and deploy machine learning models and pipelines at scale. Bridge the gap between data science and production systems.",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "SQL", "Docker", "MLOps"],
+    "nice_to_have": ["Kubernetes", "Spark", "AWS SageMaker", "Airflow", "Scala"],
+    "avg_salary": "$120,000 - $170,000",
+    "growth_rate": "40%",
+    "roadmap": [
+      "Master Python and linear algebra",
+      "Learn ML fundamentals (scikit-learn)",
+      "Deep dive into deep learning",
+      "Learn MLOps practices",
+      "Master TensorFlow or PyTorch",
+      "Study model deployment and serving",
+      "Learn containerization (Docker, K8s)",
+      "Build an end-to-end ML pipeline"
+    ]
+  },
+  {
+    "role": "DevOps Engineer",
+    "category": "Infrastructure",
+    "description": "Bridge development and operations, automating infrastructure, CI/CD pipelines, and ensuring system reliability and scalability.",
+    "required_skills": ["Linux", "Docker", "Kubernetes", "CI/CD", "AWS", "Terraform", "Python", "Bash"],
+    "nice_to_have": ["Ansible", "Prometheus", "Grafana", "Jenkins", "GitOps"],
+    "avg_salary": "$105,000 - $155,000",
+    "growth_rate": "22%",
+    "roadmap": [
+      "Master Linux fundamentals",
+      "Learn containerization (Docker)",
+      "Study container orchestration (Kubernetes)",
+      "Learn CI/CD pipelines",
+      "Master a cloud provider (AWS/GCP/Azure)",
+      "Learn Infrastructure as Code (Terraform)",
+      "Study monitoring and observability",
+      "Implement security best practices"
+    ]
+  },
+  {
+    "role": "Cloud Architect",
+    "category": "Infrastructure",
+    "description": "Design and oversee cloud infrastructure strategies, ensuring scalability, security, and cost optimization across cloud environments.",
+    "required_skills": ["AWS", "Azure", "GCP", "Networking", "Security", "Docker", "Kubernetes", "Terraform"],
+    "nice_to_have": ["Cost Optimization", "FinOps", "Multi-cloud", "Serverless", "Microservices"],
+    "avg_salary": "$130,000 - $200,000",
+    "growth_rate": "28%",
+    "roadmap": [
+      "Get cloud certifications (AWS/Azure/GCP)",
+      "Master networking concepts",
+      "Learn security and compliance",
+      "Study distributed systems design",
+      "Master IaC tools (Terraform, CDK)",
+      "Learn cost optimization strategies",
+      "Study high availability patterns",
+      "Build multi-region architectures"
+    ]
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "category": "Security",
+    "description": "Protect organizations from cyber threats, conduct security assessments, monitor systems, and respond to security incidents.",
+    "required_skills": ["Networking", "Linux", "Security", "Python", "SIEM", "Penetration Testing", "Cryptography"],
+    "nice_to_have": ["CEH", "CISSP", "Malware Analysis", "Forensics", "Cloud Security"],
+    "avg_salary": "$85,000 - $130,000",
+    "growth_rate": "33%",
+    "roadmap": [
+      "Learn networking fundamentals",
+      "Master Linux and Windows systems",
+      "Study cryptography basics",
+      "Learn ethical hacking techniques",
+      "Get security certifications (CompTIA, CEH)",
+      "Practice in CTF competitions",
+      "Learn SIEM tools",
+      "Study incident response procedures"
+    ]
+  },
+  {
+    "role": "UI/UX Designer",
+    "category": "Design",
+    "description": "Create intuitive, beautiful user interfaces and experiences. Conduct user research, prototype, and collaborate with engineering teams.",
+    "required_skills": ["Figma", "User Research", "Wireframing", "Prototyping", "CSS", "Design Systems", "Usability Testing"],
+    "nice_to_have": ["Adobe XD", "Motion Design", "HTML", "JavaScript", "Accessibility"],
+    "avg_salary": "$75,000 - $120,000",
+    "growth_rate": "16%",
+    "roadmap": [
+      "Learn design principles (typography, color)",
+      "Master Figma or Adobe XD",
+      "Study user research methods",
+      "Learn wireframing and prototyping",
+      "Understand accessibility standards",
+      "Build a portfolio of case studies",
+      "Learn basic HTML/CSS",
+      "Study design systems"
+    ]
+  },
+  {
+    "role": "Blockchain Developer",
+    "category": "Emerging Tech",
+    "description": "Build decentralized applications, smart contracts, and blockchain infrastructure across various distributed ledger platforms.",
+    "required_skills": ["Solidity", "JavaScript", "Web3.js", "Ethereum", "Smart Contracts", "Python", "Cryptography"],
+    "nice_to_have": ["Rust", "Go", "DeFi", "NFTs", "Layer 2 solutions"],
+    "avg_salary": "$120,000 - $180,000",
+    "growth_rate": "45%",
+    "roadmap": [
+      "Learn blockchain fundamentals",
+      "Master JavaScript/TypeScript",
+      "Study Solidity programming",
+      "Build smart contracts on Ethereum",
+      "Learn Web3.js/Ethers.js",
+      "Study DeFi protocols",
+      "Learn testing for smart contracts",
+      "Build a dApp project"
+    ]
+  },
+  {
+    "role": "Product Manager",
+    "category": "Product",
+    "description": "Define product vision and strategy, prioritize features, work cross-functionally with engineering and design to deliver products users love.",
+    "required_skills": ["Product Strategy", "Data Analysis", "User Research", "Agile", "SQL", "Communication", "Roadmapping"],
+    "nice_to_have": ["A/B Testing", "Python", "Figma", "Jira", "OKRs"],
+    "avg_salary": "$100,000 - $160,000",
+    "growth_rate": "19%",
+    "roadmap": [
+      "Learn product management frameworks",
+      "Master agile/scrum methodology",
+      "Study user research techniques",
+      "Learn data analysis (SQL, analytics)",
+      "Get a PM certification (CSPO, PMI)",
+      "Build product intuition through side projects",
+      "Study metrics and KPIs",
+      "Learn stakeholder management"
+    ]
+  },
+  {
+    "role": "Mobile Developer",
+    "category": "Software Engineering",
+    "description": "Build native or cross-platform mobile applications for iOS and Android, focusing on performance, UX, and device capabilities.",
+    "required_skills": ["React Native", "JavaScript", "Swift", "Kotlin", "REST APIs", "Git", "Mobile UI Design"],
+    "nice_to_have": ["Flutter", "Dart", "Firebase", "App Store Optimization", "Testing"],
+    "avg_salary": "$90,000 - $140,000",
+    "growth_rate": "21%",
+    "roadmap": [
+      "Learn JavaScript fundamentals",
+      "Choose a path: native (Swift/Kotlin) or cross-platform",
+      "Master React Native or Flutter",
+      "Learn mobile UI/UX patterns",
+      "Understand device APIs and permissions",
+      "Learn app store deployment",
+      "Study offline-first architecture",
+      "Build and publish 2-3 apps"
+    ]
+  },
+  {
+    "role": "Backend Engineer",
+    "category": "Software Engineering",
+    "description": "Design and build scalable server-side systems, APIs, and databases that power applications and handle millions of requests.",
+    "required_skills": ["Python", "Node.js", "SQL", "NoSQL", "REST APIs", "Docker", "Git", "System Design"],
+    "nice_to_have": ["Go", "Rust", "Kafka", "Redis", "gRPC", "Microservices"],
+    "avg_salary": "$95,000 - $145,000",
+    "growth_rate": "20%",
+    "roadmap": [
+      "Master a backend language (Python/Node.js/Go)",
+      "Learn databases (SQL + NoSQL)",
+      "Study API design patterns",
+      "Learn system design principles",
+      "Master containerization (Docker)",
+      "Study caching strategies",
+      "Learn message queues (Kafka/RabbitMQ)",
+      "Build high-traffic APIs"
+    ]
+  },
+  {
+    "role": "AI Research Scientist",
+    "category": "Data & AI",
+    "description": "Advance the state of AI through original research, publish papers, and develop novel algorithms and architectures.",
+    "required_skills": ["Deep Learning", "Python", "Machine Learning", "Mathematics", "Research", "TensorFlow", "PyTorch", "Statistics"],
+    "nice_to_have": ["NLP", "Computer Vision", "Reinforcement Learning", "CUDA", "Distributed Training"],
+    "avg_salary": "$130,000 - $250,000",
+    "growth_rate": "50%",
+    "roadmap": [
+      "Get a strong math foundation (linear algebra, calculus)",
+      "Master Python and ML frameworks",
+      "Study neural network architectures",
+      "Read and reproduce research papers",
+      "Specialize in a domain (NLP/CV/RL)",
+      "Contribute to open-source ML projects",
+      "Publish research or blog posts",
+      "Pursue PhD or research internship"
+    ]
+  }
+]
